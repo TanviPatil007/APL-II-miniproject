@@ -1,0 +1,113 @@
+.register-container {
+  display: flex;
+  height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.register-left {
+  flex: 1;
+  background: linear-gradient(135deg, #198754, #10452a);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+.register-left h2 {
+  font-size: 2rem;
+}
+
+.register-left p {
+  margin: 1rem 0;
+  font-size: 1rem;
+  text-align: center;
+  max-width: 300px;
+}
+
+.signin-btn {
+  padding: 0.7rem 1.5rem;
+  background-color: transparent;
+  border: 2px solid white;
+  color: white;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.signin-btn:hover {
+  background-color: white;
+  color: #0d1b2a;
+}
+
+.register-right {
+  flex: 1;
+  background-color: white;
+  padding: 3rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.register-right h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.social-icons i {
+  font-size: 1.2rem;
+  margin: 0 10px;
+  cursor: pointer;
+  color: #0d1b2a;
+}
+
+.or-text {
+  font-size: 0.9rem;
+  color: gray;
+  margin: 1rem 0;
+}
+
+.register-form {
+  display: flex;
+  flex-direction: column;
+  width: 80%;
+  max-width: 400px;
+}
+
+.register-form input[type="text"],
+.register-form input[type="email"],
+.register-form input[type="password"] {
+  padding: 0.8rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 25px;
+  padding-left: 20px;
+  outline: none;
+  font-size: 1rem;
+  background-color: #f5f5f5;
+}
+
+.checkbox-label {
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.signup-btn {
+  padding: 0.8rem;
+  background-color: #198754;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s;
+}
+
+
+.signup-btn:hover {
+  background-color: white;
+  color: #0d1b2a;
+  border: 2px solid #198754;
+}
